@@ -26,15 +26,15 @@ The web app lets you upload any handwritten digit image and see the prediction i
 
 ## Project Structure
 handwritten-character-recognition/
-├── src/
-│   ├── model.py          # Model architecture
-│   ├── train.py          # Training script
-│   └── predict.py        # CLI prediction tool
-├── models/               # Trained model (generated after training)
-├── app.py                # Web demo
-├── requirements.txt
-├── README.md
-└── .gitignore
+|-- src/
+│   |-- model.py          # Model architecture
+│   |-- train.py          # Training script
+│   |-- predict.py        # CLI prediction tool
+|-- models/               # Trained model (generated after training)
+|-- app.py                # Web demo
+|-- requirements.txt
+|-- README.md
+|-- .gitignore
 
 
 ---
