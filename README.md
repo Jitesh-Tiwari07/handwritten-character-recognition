@@ -31,38 +31,73 @@ The web app lets you upload any handwritten digit image and see the prediction i
 
 ---
 
-## How to Set Up and Run
+# How to Set Up and Run
 
-### 1. Clone the repo
+## 1. Clone the Repository
+
 ```bash
-git clone  https://github.com/Jitesh-Tiwari07/handwritten-character-recognition.git
+git clone <repository-url>
 cd handwritten-character-recognition
-2. Create and activate virtual environment
-Bashpython -m venv venv
-venv\Scripts\activate     # For Windows
-3. Install dependencies
-Bashpip install -r requirements.txt
-4. Train the model
-Bashpython src/train.py
-5. Launch the web app
-Bashstreamlit run app.py
-Open your browser and go to http://localhost:8501
-Quick Test (Command Line)
-After training, you can test single images using:
-Bashpython src/predict.py path/to/your/digit_image.png
+```
 
-Results
+## 2. Create Virtual Environment
 
-Test Accuracy: 98.90%
-Trained for 5 epochs
-Model saved as models/mnist_cnn.h5
+### Windows
 
-Technologies
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
 
-Python
-TensorFlow / Keras
-Streamlit
-NumPy & Pillow
+### Linux / macOS
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+## 3. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+## 4. Train the Model
+
+```bash
+python src/train.py
+```
+
+## 5. Launch the Web App
+
+```bash
+streamlit run app/app.py
+```
+
+Open:
+
+http://localhost:8501
+
+## Quick Test
+
+```bash
+python src/predict.py path/to/image.png
+```
+
+# Results
+
+- Test Accuracy: ~99%
+- Trained for 5 epochs
+- Model saved as `models/cnn_model.h5`
+
+# Technologies Used
+
+- Python
+- TensorFlow / Keras
+- OpenCV
+- Streamlit
+- NumPy
+- Pillow
 
 
 Made with ❤️ for learning and experimenting.
