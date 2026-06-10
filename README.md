@@ -25,16 +25,8 @@ The web app lets you upload any handwritten digit image and see the prediction i
 ---
 
 ## Project Structure
-handwritten-character-recognition/
-|-- src/
-│   |-- model.py          # Model architecture
-│   |-- train.py          # Training script
-│   |-- predict.py        # CLI prediction tool
-|-- models/               # Trained model (generated after training)
-|-- app.py                # Web demo
-|-- requirements.txt
-|-- README.md
-|-- .gitignore
+<img width="579" height="269" alt="image" src="https://github.com/user-attachments/assets/92d1f8a1-7720-4000-a2b8-aee5ba9ba6b6" />
+
 
 
 ---
